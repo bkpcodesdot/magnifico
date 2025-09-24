@@ -1,0 +1,326 @@
+/* Custom page width for Twenty Twenty-Five theme */
+section  {
+    max-width: 1440px !important;
+    margin: 0 auto; /* Centers the content */
+}
+
+.wp-block-group .is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+    max-width: 1440px !important;
+    margin-top: 0px !important;
+}
+
+.banner_section{
+    padding-bottom: 24px;
+}
+
+.is-layout-constrained > .alignwide {
+    max-width:  1440px !important;
+}
+
+.page .entry-content,
+.page .content-area {
+    width: 100%;
+}
+
+.kb-buttons-wrap.header_buttons{
+    flex-wrap: unset !important;
+}
+
+.wp-block-post-title, header{
+    display: none;
+}
+
+.main_headding{
+    margin: 0px!important;
+}
+
+.bnner_text{
+    margin: 24px 0px;
+}
+
+.has-global-padding {
+    margin-top: 0px !important;
+}
+
+.mail_input input{
+    padding: 4px 10px !important;
+    border-radius: 8px !important;
+}
+
+.banner_gallery img{
+    object-fit: contain !important;
+    width: 100px !important;
+}
+
+.banner_gallery{
+    background-color: #F1F5F9;
+    padding: 16px;
+    margin: 24px 0px;
+    border-radius: 8px;
+}
+
+.image-box {
+  position: relative;
+  display: inline-block;
+}
+.image-box::after {
+  content: "";
+  background: url("http://localhost/magnifico/wp-content/uploads/2025/09/Icons.png") no-repeat;
+  background-size: contain;
+  position: absolute;
+  bottom: -58px;
+  right: -64px;
+  width: 176px;
+  height: 176px;
+  z-index: -3;
+}
+
+.small-bg-img {
+  position: relative; 
+  display: inline-block; 
+}
+
+.small-bg-img::after {
+  content: "";
+  position: absolute;
+  width: 176px;  
+  height: 176px; 
+  bottom: 96px;
+  left: -64px;
+  background: url("http://localhost/magnifico/wp-content/uploads/2025/09/Icons.png") no-repeat;
+  background-size: contain;
+  pointer-events: none; 
+  z-index: -3;
+}
+
+
+.sub_heading{
+    margin: 0px !important; 
+}
+
+.btn_non_border{
+    padding-left: 0px !important;
+    padding-top: 0px !important;
+}
+
+.bg_column {
+    margin-bottom: 0px;
+     padding: 80px;
+}
+
+.bg_section .kt-inside-inner-col{
+     border-radius: 30px !important;
+}
+
+.left-padding_non {
+    padding-left: 0px !important;
+}
+
+.image2-box  {
+  position: relative;
+  display: inline-block;
+  
+}
+.image2-box::after {
+  content: "";
+  background: url("http://localhost/magnifico/wp-content/uploads/2025/09/Icons.png") no-repeat;
+  background-size: contain;
+  position: absolute;
+  bottom: 148px;
+  right: -62px;
+  width: 176px;
+  height: 176px;
+  z-index: -4;
+}
+
+.image2-box::after :first-child{
+    display: none!important;
+}
+
+.carousel-inner .carousel-inner{
+    z-index: 1111;
+}
+
+.home_tabs .kt-tabs-title-list{
+    justify-content: left;
+}
+
+.home_tabs .kt-tabs-wrap .wp-block-kadence-tab{
+    border : 0px !important;
+    padding-left: 0px !important;
+}
+
+.home_tabs .kt-tab-title {
+    border-bottom-width: 1px !important;
+}
+
+.image2-box figure img, .image-box figure img, footer.wp-block-template-part .wp-block-group{ 
+    display: none;
+}
+
+
+.footer_copyright{
+    display: flex;
+}
+
+main .alignfull.has-global-padding {
+    padding-top: 10px !important;
+    padding-bottom: 0px !important;
+}
+
+.footer_logo{
+    font-size: 18px;
+    font-weight: 500;
+    color:#0F172A;
+}
+
+.copyright_text{
+    font-size: 16px;
+    font-weight: 400; 
+}
+
+.footer_copy{
+    display: flex;
+}
+.wp-block-columns.is-layout-flex.wp-container-core-columns-is-layout-28f84493.wp-block-columns-is-layout-flex {
+    margin-bottom: 0px !important;
+}
+
+.kt-tab-title-inactive a.kt-tab-title{
+    border-bottom: 2px solid #CBD5E1 !important;
+}
+
+
+.mail_input {
+  position: relative;
+  display: inline-block;
+}
+
+.mail_input input[type="email"] {
+  padding-left: 40px; /* space for icon */
+}
+
+.mail_input::before {
+  content: "";
+  background: url("http://localhost/magnifico/wp-content/uploads/2025/09/envelope.png") no-repeat center;
+  background-size: 24px;
+  width: 27px;
+  height: 27px;
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.mail_input input[type="email"] {
+  padding-left: 40px !important; /* placeholder + text move right */
+}
+
+.kt-tab-title.kt-tab-title-1{
+    border-top-left-radius: 8px !important;
+    border-top-right-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+    border-bottom-left-radius: 8px !important;
+} 
+
+.kt-tab-title.kt-tab-title-2 {
+     border-top-left-radius: 0px !important;
+    border-top-right-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+    border-bottom-left-radius: 0px !important;
+    border-left: 0px !important;
+    border-right: 0px !important;
+}
+
+.kt-tab-title.kt-tab-title-3 {
+     border-top-left-radius: 0px !important;
+    border-top-right-radius: 8px !important;
+    border-bottom-right-radius: 8px !important;
+    border-bottom-left-radius: 0px !important;
+}
+
+@media only screen and (max-width: 768px) {
+    .image-box .carousel-item.videoItem, .play{
+        height: 239px !important;
+    }
+    
+    .image-box::after, .image2-box::after{
+        display: none;
+    }
+
+    main .wp-block-group{
+        padding:0px;
+        padding-right: 0px;
+    }
+
+    .item-1 {
+    order: 2; /* This will appear second */
+    }
+
+    .item-2 {
+    order: 1; /* This will appear first */
+    }
+
+    .bg_section .kt-inside-inner-col, .join_section{
+        border-radius: 0px !important;
+    }
+
+    .image2-box .carousel-item.videoItem{
+        height: 229px !important;
+    }
+
+    .sub_heading{
+        font-size: 40px !important;
+    }
+
+    .footer_copy{
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 0px;
+    }
+
+    .hide_menu{
+        display: none;
+    }
+
+    .footer_menu_left .kb-navigation.menu{
+       justify-content: left !important;
+    }
+
+    .bg_column {
+        padding: 48px 24px !important;
+    }
+
+    .footer_menu_left a.kb-nav-link-content {
+        padding: 0px 5px !important;
+    }
+
+    .subscribe_form .kb-row-layout-id8_2322c0-90 > .kt-row-column-wrap{
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    .kb-email-field{
+        padding: 8px 10px !important;
+    }
+
+    footer{
+        margin: 0;
+    }
+    input[type="email"]::placeholder {
+        font-size: 16px;
+    }
+
+    .mail_input::before {
+        display: none;
+    }
+
+    .mail_input input[type="email"] {
+        padding-left: 15px !important; 
+        padding-bottom: 10px !important;
+    }
+    .blank_column{
+        display: none;
+    }
+
+        
+}
